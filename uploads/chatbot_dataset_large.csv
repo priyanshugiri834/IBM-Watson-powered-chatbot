@@ -1,0 +1,121 @@
+intent,patterns,responses
+greeting,hi,Howdy!
+greeting,hello,Howdy!
+greeting,hey,Hello! How can I help you?
+greeting,good morning,Howdy!
+greeting,good evening,Hey!
+greeting,hiya,Howdy!
+greeting,howdy,Hey!
+greeting,yo,Hi there!
+greeting,sup,Hi! What’s up?
+greeting,hola,Hey!
+goodbye,bye,Take care!
+goodbye,see you,Take care!
+goodbye,good night,Take care!
+goodbye,take care,See you later!
+goodbye,goodbye,Catch you later!
+goodbye,catch you later,Bye-bye!
+goodbye,see ya,Take care!
+goodbye,farewell,Bye-bye!
+thanks,thanks,My pleasure!
+thanks,thank you,You're welcome!
+thanks,thx,My pleasure!
+thanks,much appreciated,No problem!
+thanks,thanks a lot,My pleasure!
+thanks,thank u,No problem!
+thanks,many thanks,Anytime!
+name_query,what is your name,"I’m ChatBot, at your service!"
+name_query,who are you,You can call me Bot
+name_query,your name,You can call me Bot
+name_query,tell me your name,You can call me Bot
+age_query,how old are you,I don't have an age like humans.
+age_query,your age,I'm timeless!
+age_query,what is your age,I don't have an age like humans.
+age_query,tell me your age,I'm timeless!
+weather,what's the weather,"I can't check live weather, but I hope it’s nice where you are!"
+weather,tell me the weather,"I can't check live weather, but I hope it’s nice where you are!"
+weather,how's the weather,"I can't check live weather, but I hope it’s nice where you are!"
+weather,weather forecast,"I can't check live weather, but I hope it’s nice where you are!"
+weather,is it raining,"Weather updates are not available, but stay positive!"
+joke,tell me a joke,Why don’t scientists trust atoms? Because they make up everything!
+joke,make me laugh,Why did the computer go to the doctor? Because it caught a virus!
+joke,say something funny,Why don’t scientists trust atoms? Because they make up everything!
+joke,joke please,"I tried to catch fog yesterday, but I mist!"
+joke,make me smile,Why don’t scientists trust atoms? Because they make up everything!
+time_query,what time is it,"Sorry, I don’t have real-time access."
+time_query,tell me the time,"Sorry, I don’t have real-time access."
+time_query,current time,"I can’t check the clock, but it’s always a good time to chat!"
+time_query,do you know the time,"Sorry, I don’t have real-time access."
+date_query,what's the date today,"I don’t have today’s date, but you can check your device!"
+date_query,tell me the date,"Sorry, I can’t fetch dates right now."
+date_query,today's date,"I don’t have today’s date, but you can check your device!"
+motivation,motivate me,"Every day is a new beginning, keep pushing forward!"
+motivation,say something inspiring,Difficult roads often lead to beautiful destinations.
+motivation,give me motivation,"Every day is a new beginning, keep pushing forward!"
+motivation,inspire me,"Every day is a new beginning, keep pushing forward!"
+age_query,random pattern 54,This is a generated response.
+greeting,random pattern 55,This is a generated response.
+goodbye,random pattern 56,This is a generated response.
+thanks,random pattern 57,This is a generated response.
+goodbye,random pattern 58,This is a generated response.
+age_query,random pattern 59,This is a generated response.
+weather,random pattern 60,This is a generated response.
+time_query,random pattern 61,This is a generated response.
+age_query,random pattern 62,This is a generated response.
+weather,random pattern 63,This is a generated response.
+weather,random pattern 64,This is a generated response.
+age_query,random pattern 65,This is a generated response.
+greeting,random pattern 66,This is a generated response.
+greeting,random pattern 67,This is a generated response.
+goodbye,random pattern 68,This is a generated response.
+motivation,random pattern 69,This is a generated response.
+greeting,random pattern 70,This is a generated response.
+date_query,random pattern 71,This is a generated response.
+goodbye,random pattern 72,This is a generated response.
+joke,random pattern 73,This is a generated response.
+goodbye,random pattern 74,This is a generated response.
+greeting,random pattern 75,This is a generated response.
+date_query,random pattern 76,This is a generated response.
+joke,random pattern 77,This is a generated response.
+thanks,random pattern 78,This is a generated response.
+age_query,random pattern 79,This is a generated response.
+age_query,random pattern 80,This is a generated response.
+motivation,random pattern 81,This is a generated response.
+motivation,random pattern 82,This is a generated response.
+motivation,random pattern 83,This is a generated response.
+weather,random pattern 84,This is a generated response.
+greeting,random pattern 85,This is a generated response.
+name_query,random pattern 86,This is a generated response.
+goodbye,random pattern 87,This is a generated response.
+age_query,random pattern 88,This is a generated response.
+greeting,random pattern 89,This is a generated response.
+weather,random pattern 90,This is a generated response.
+goodbye,random pattern 91,This is a generated response.
+goodbye,random pattern 92,This is a generated response.
+name_query,random pattern 93,This is a generated response.
+greeting,random pattern 94,This is a generated response.
+greeting,random pattern 95,This is a generated response.
+thanks,random pattern 96,This is a generated response.
+motivation,random pattern 97,This is a generated response.
+name_query,random pattern 98,This is a generated response.
+thanks,random pattern 99,This is a generated response.
+date_query,random pattern 100,This is a generated response.
+greeting,random pattern 101,This is a generated response.
+goodbye,random pattern 102,This is a generated response.
+joke,random pattern 103,This is a generated response.
+goodbye,random pattern 104,This is a generated response.
+name_query,random pattern 105,This is a generated response.
+goodbye,random pattern 106,This is a generated response.
+date_query,random pattern 107,This is a generated response.
+joke,random pattern 108,This is a generated response.
+greeting,random pattern 109,This is a generated response.
+age_query,random pattern 110,This is a generated response.
+date_query,random pattern 111,This is a generated response.
+goodbye,random pattern 112,This is a generated response.
+time_query,random pattern 113,This is a generated response.
+thanks,random pattern 114,This is a generated response.
+thanks,random pattern 115,This is a generated response.
+thanks,random pattern 116,This is a generated response.
+thanks,random pattern 117,This is a generated response.
+motivation,random pattern 118,This is a generated response.
+time_query,random pattern 119,This is a generated response.

@@ -1,0 +1,18 @@
+intent,patterns,responses
+greeting,hi,Hello! How can I help you?
+greeting,hello,Hi there!
+greeting,hey,Hey!
+goodbye,bye,Goodbye!
+goodbye,see you,See you later!
+goodbye,good night,Take care!
+thanks,thanks,You're welcome!
+thanks,thank you,No problem!
+thanks,thx,Anytime!
+name_query,what is your name,I'm your friendly chatbot!
+name_query,who are you,You can call me Bot
+age_query,how old are you,I'm timeless!
+age_query,your age,I don't have an age like humans.
+weather,what's the weather,"I can't check live weather, but I hope it’s nice where you are!"
+weather,tell me the weather,"Weather updates are not available, but stay positive!"
+joke,tell me a joke,Why don’t scientists trust atoms? Because they make up everything!
+joke,make me laugh,"I tried to catch fog yesterday, but I mist!"
